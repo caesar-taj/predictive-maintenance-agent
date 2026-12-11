@@ -79,10 +79,8 @@ Python, pandas, scikit-learn, sentence-transformers, ChromaDB, Gradio, matplotli
 
 ## Repository contents
 
-- `jet_engine_agent.ipynb`: the full project notebook
+- `predictive_maintanance_agent.ipynb`: the full project notebook
 - `maintenance_guide.md`: the simulated maintenance guide
-- `agent_eval_results.csv`: agent answers with and without the guide
-- `screenshots/`: dashboard screenshots
 
 ## Data and credits
 
